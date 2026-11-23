@@ -1,4 +1,4 @@
-# 2026 机场推荐｜稳定便宜专线机场排行榜（10月更新）
+# 2026 机场推荐｜稳定便宜专线机场排行榜（11月更新）
 
 > 本仓库是 [Clash机场（clashjichang.com.cn）](https://clashjichang.com.cn/) 的「机场推荐」榜单精简版，每周随官网同步更新。
 > 完整榜单、五维评分、节点在线检测与每家机场的详细测评请看：**[机场推荐 · 2026](https://clashjichang.com.cn/)**
@@ -22,7 +22,7 @@
 | 9 | [星岛梦](https://clashjichang.com.cn/ceping/xingdaomeng/) | IEPL / IPLC 专线 | ¥8.0 | 60GB/月 | 63/69 | `nmw888` | 8.5 |
 | 10 | [一翻云](https://clashjichang.com.cn/ceping/yifanyun/) | IEPL 专线 | ¥8.2 | 60GB/月 | 72/72 | `1FLYYUN` | 8.2 |
 | 11 | [Firefly](https://clashjichang.com.cn/ceping/firefly/) | IPLC 专线 | ¥8.0 | 60GB/月 | 47/49 | `firefly` | 8.0 |
-| 12 | [无忧](https://clashjichang.com.cn/ceping/wuyou/) | IPLC 专线 | ¥6.6 | 40GB/月 | 36/49 | `wuyou` | 8.0 |
+| 12 | [无忧](https://clashjichang.com.cn/ceping/wuyou/) | IPLC 专线 | ¥6.6 | 50GB/月 | 36/49 | `wuyou` | 8.0 |
 
 完整 29 家排名见 **[机场排行榜](https://clashjichang.com.cn/jichang-paihangbang/)**。
 
@@ -86,4 +86,4 @@
 
 ---
 
-最后更新：2026-10-17　·　完整版：**[clashjichang.com.cn](https://clashjichang.com.cn/)**
+最后更新：2026-11-23　·　完整版：**[clashjichang.com.cn](https://clashjichang.com.cn/)**
