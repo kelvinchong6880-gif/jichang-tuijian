@@ -3,7 +3,7 @@
 # 机场推荐 2026｜机场排行榜｜稳定机场推荐｜便宜专线机场（12月更新）
 
 <p align="center">
-<img src="https://img.shields.io/badge/更新-2026-12-01-ff5a1f" alt="更新日期">
+<img src="https://img.shields.io/badge/更新-2026--12--01-ff5a1f" alt="更新日期">
 <img src="https://img.shields.io/badge/收录机场-40_家-2a1307" alt="收录数量">
 <img src="https://img.shields.io/badge/精选推荐-12_家-0a6cff" alt="精选数量">
 <img src="https://img.shields.io/badge/主站-clashjichang.com.cn-138a52" alt="主站">
